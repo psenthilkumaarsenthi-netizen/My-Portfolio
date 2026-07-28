@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Portfolio</title>
+        
+        <style>
+            .cover{
+                width:stretch;
+                height:800px;
+                display:flex;
+                border-radius: 20px;
+                justify-content: center;
+                object-fit: cover;
+            }
+            .hero-car{
+                color: Navy;
+                font-size: 36px;
+                font-weight: bold;
+                background-color: white; 
+            }
+            nav a {
+                text-decoration: None;
+                color: black;
+                padding : 20px;
+                border : 2px solid black;
+                border-radius : 20px;
+                margin : 10px;
+                transition: 0.5s;
+                justify-content: center;
+            }
+            nav a:hover {
+                background:royalblue;
+                color :gold;
+            }
+            .Images{
+                display:flex;
+                justify-content: space-between;
+                padding: 20px;
+            }
+            .profile{
+                width:300px;
+                height:auto;
+                border-radius: 20%;
+                object-fit: cover;
+                margin-right: 30px;
+            }
+            .text{
+                flex: 1;
+                font-family: 'Segoe UI',Arial, sans-serif;
+                color: #333;
+                line-height: 1.6;
+            }
+            .highlight{
+                font-weight: bold;
+                color: navy;
+            }
+            .keyword{
+                color: #6A1B9A;
+                font-style: italic;
+            }
+            .special{
+                color: #C62828;
+                text-decoration: underline;
+            }
+            .container{
+                display:flex;
+                align-items: stretch;
+            }
+            
+            .card-skill{
+                width: 320px;
+                height: 400px;
+                perspective:1000px;
+            }
+            .card-Achi{
+                width: 320px;
+                height: 400px;
+                perspective:1000px;
+            }
+            .card-Goal{
+                width: 320px;
+                height: 400px;
+                perspective:1000px;
+            }
+            .card-pro{
+                width: 320px;
+                height: 400px;
+                perspective:1000px;
+            }
+             .card-co{
+                width: 320px;
+                height: 400px;
+                perspective:1000px;
+            }
+            .card-inner-rotate{
+                width: 100%;
+                height: 100%;
+                position: relative;
+                transform-style: preserve-3d;
+                transition: 0.8s;
+            }
+            .card-skill:hover .card-inner-rotate{
+                transform:rotateY(180deg);
+            }
+            .card-Achi:hover .card-inner-rotate{
+                transform:rotateY(180deg);
+            }
+            .card-Goal:hover .card-inner-rotate{
+                transform:rotateY(180deg);
+            }
+            .card-pro:hover .card-inner-rotate{
+                transform:rotateY(180deg);
+            }
+            .card-co:hover .card-inner-rotate{
+                transform:rotateY(180deg);
+            }
+            .card-front,.card-back{
+                width: 100%;
+                height: 100%;
+                position: absolute;
+                flex-direction: column;
+                backface-visibility: hidden;
+                border: 3px solid gold;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: 20px;
+                box-shadow: 0 10px 20px rgba(0,0,0,.2);
+            }
+            .card-front{
+                background:#1e293b;
+                color:white;
+            }
+            .card-back{
+                background:white;
+                color:#222;
+                transform:rotateY(180deg);
+            }
+            .card-container{
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 30px;
+
+            }
+
+        </style>
+    </head>
+    <body>
+        <nav>
+            <a href = "#Home">Home</a>
+            <a href = "#About">About</a>
+            <a href = "#Skills">Skills</a>
+            <a href = "#Achivements">Achivements</a>
+            <a href = "#Goals">Goals</a>
+            <a href = "#Projects">Projects</a>
+            <a href = "#Contact">Contact</a>
+            <a href = "#Resume">Resume</a>
+        </nav>
+        <section id ="Home">
+             <h1 class="hero-card">Senthil Kumaar P <br>
+         “Aspiring developer, passionate designer.”  </h1>
+         <div class="cover">
+            <img src="coverpage.PNG">
+         </div>
+        </section>
+        <section id="About">
+            <div class="Images">
+            <div class="container">
+            <img src="yes.JPEG" class = "profile">
+            </div>
+            <div class="text">
+            <p style="text-align: left;">
+                <h2>About Me</h2>
+
+<br>Hi, I'm <span class="highlight">P. Senthil Kumaar</span>, a second-year <span class="highlight">B.Tech Computer Science and Business Systems (CSBS)</span> student at <span class="highlight">Thiagarajar College of Engineering (TCE), Madurai</span>. I am a passionate and aspiring Web Development Engineer who enjoys transforming ideas into interactive, user-friendly websites.
+
+My journey into web development began with a love for drawing anime characters.
+Designing creative artwork gradually sparked my interest in creating beautiful and functional websites. 
+Today, I enjoy both the technical and creative aspects of web development, combining programming with design to build meaningful digital experiences.
+
+I have hands-on experience with <span class="keyword">C, Python, HTML, and JSON</span>, along with strong knowledge of <span class="special">Data Structures and Algorithms (DSA)</span>. 
+I regularly use tools such as <span class="keyword">Visual Studio Code, GitHub, and LTspice</span> to develop projects and strengthen my technical skills. 
+Beyond programming, I consider myself an innovative thinker, a problem solver, and an effective communicator who enjoys learning new technologies.
+
+My academic journey has taught me the value of perseverance. Reaching Thiagarajar College of Engineering was not easy—I overcame several challenges to achieve this milestone, 
+and those experiences strengthened my determination to keep growing. Every obstacle has motivated me to work harder and pursue excellence.
+
+I have worked on several practical projects and case studies, including <span class="special">WhatsApp Automation</span>
+The <span class="special">Great Nicobar Project Case Study</span> and <span class="special">Live Line Guard</span>, each of which enhanced my problem-solving abilities and exposed me to real-world applications of technology.
+
+One of my proudest academic achievements is scoring a <span class="highlight">centum in Physics in my Class 11 public examination</span>. 
+In Class 12, I scored <span class="highlight">570 out of 600</span>, which further strengthened my foundation and motivated me to continue improving.
+
+My long-term goal is to continuously learn modern technologies, gain real-world experience, and use my skills to solve meaningful problems through innovative software and web applications. 
+I believe that learning never stops, and I strive to become a developer who creates technology that makes a positive impact on people's lives.
+
+            </p>
+            </div>
+            </div>
+
+        </section>
+        <section id="Skills">
+        <div class="card-container">
+            <div class="card-skill">
+                <div class="card-inner-rotate">
+                    <div class="card-front">
+                        <h2>Programming & Development </h2>
+                        <p>Hover to view</p>
+                    </div>
+                    <div class="card-back">
+                        <p>Skills</p>
+                        <p>✔ C Programming</p>
+                        <p>✔ Data Structures & Algorithms</p>
+                        <p>✔ HTML</p>
+                        <p>✔ CSS</p> 
+                        <p>✔ Python Basics</p>
+                    </div>
+                </div>
+            </div>
+        
+
+            <div class="card-skill">
+                <div class="card-inner-rotate">
+                    <div class="card-front">
+                        <h2>Automation & Tools</h2>
+                        <p>Hover to view</p>
+                    </div>
+                    <div class="card-back">
+                        <p>Skills</p>
+                        <p>✔ Selenium Automation</p>
+                        <p>✔ JSON Handling</p>
+                        <p>✔ LT SPICE</p>
+                        <p>✔ VS Code Editor</p> 
+                        <p>✔ Linux OS</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-skill">
+                <div class="card-inner-rotate">
+                    <div class="card-front">
+                        <h2>Non-Technical Skills</h2>
+                        <p>Hover to view</p>
+                    </div>
+                    <div class="card-back">
+                        <p>Skills</p>
+                        <p>✔ Problem Solving</p>
+                        <p>✔ Communication Skills</p>
+                        <p>✔ Innovative Thinking</p>
+                        <p>✔ Story Telling</p> 
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        </section>
+
+        <section id="Achivements">
+        <div class="card-container">
+            <div class="card-Achi">
+                <div class="card-inner-rotate">
+                    <div class="card-front">
+                        <h2>Achivements</h2>
+                        <p>Hover to see</p>
+                    </div>
+                    <div class="card-back">
+                        <p>🔹Data Fundamentals Certificate</p>
+                        <p>🔹Getting Started with Data Certificate</p>
+                        <p>🔹C Programming Certificate</p>
+                        <p>🔹Toolathon Participation Certificate</p>
+                        <p>🔹12th Physics Centum Scoerer</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </section>
+
+        <section id="Goals">
+            <div class="card-container">
+            <div class="card-Goal">
+                <div class="card-inner-rotate">
+                    <div class="card-front">
+                        <h2>Long Time Goals</h2>
+                        <p>Hover to see</p>
+                    </div>
+                    <div class="card-back">
+                        <p>✔ Software Engineer at IBM/Amazon</p>
+                        <p>✔ Become a Full-Stack Architect</p>
+                        <p>✔ Build Innovative Products</p>
+                        <p>✔ Be a Responsible & Ethical Professional</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-Goal">
+                <div class="card-inner-rotate">
+                    <div class="card-front">
+                        <h2>Short Time Goals</h2>
+                        <p>Hover to see</p>
+                    </div>
+                    <div class="card-back">
+                        <p>✔ Strengthen Backend Development</p>
+                        <p>✔ Improve Communication Skills</p>
+                        <p>✔ Develop Investment Skills</p>
+                        <p>✔ Build Real-World Projects</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        </section>
+
+        <section id="Projects">
+        <div class="card-container">
+            <div class="card-pro">
+                <div class="card-inner-rotate">
+                    <div class="card-front">
+                        <h2>Project 1</h2>
+                        <p>Hover to see</p>
+                    </div>
+                    <div class="card-back">
+                        <h2>Auto Messaging in WhatsApp</h2>
+                        <p>Tools Used: C, Selenium, JSON<br>
+Developed an automated messaging system capable of sending scheduled WhatsApp messages. Implemented browser
+automation and structured data handling for efficiency.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-pro">
+                <div class="card-inner-rotate">
+                    <div class="card-front">
+                        <h2>Project 2</h2>
+                        <p>Hover to see</p>
+                    </div>
+                    <div class="card-back">
+                        <h2>Case study on Great Nicobar Project</h2>
+                        <p>Conducted a case study on the Great Nicobar Project, analyzing its
+national benefits and impact on indigenous communities, and proposed balanced solutions based on survey insights
+to support sustainable development.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-pro">
+                <div class="card-inner-rotate">
+                    <div class="card-front">
+                        <h2>Project 3</h2>
+                        <p>Hover to see</p>
+                    </div>
+                    <div class="card-back">
+                        <h2>Live Line Guard Prototype</h2>
+                        <p>Developed a prototype of a live line guard device that continuously monitors
+power lines, detects faults in real time, and sends location-based alerts to improve safety and reduce manual
+inspections.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        </section>
+
+        <section id="Contact">
+            <div class="card-container">
+            <div class="card-co">
+                <div class="card-inner-rotate">
+                    <div class="card-front">
+                        <h2>Contact</h2>
+                        <p>Hover to see</p>
+                    </div>
+                    <div class="card-back">
+                        <p>🔹E-mail : psenthilkumaarsenti@gmail.com</p>
+                        <p>🔹Linkedin : Senthil Kumaar P</p>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+    <section id="Resume">
+            <h2 style="text-align: center;">MY RESUME</h2>
+        <div class="cover">
+            <img src="rseumetowebsite.PNG">
+        </div>
+    </section>
+
+    </body>
+</html>
